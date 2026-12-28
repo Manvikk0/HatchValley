@@ -1,0 +1,18 @@
+{
+ "skill": "f578aba9.ddd4eb3d",
+ "harness": "1.7",
+ "name": "Hatch Valley",
+ "prompt": "A widget that shows my workouts in an aesthetic, simple way. I choose an egg, one workout hatches it, and more workouts evolve it. Six original elemental creatures (electric, fire, water, grass, ice, rock) go from cute to fierce. The background matches the creature, each grown one changes the valley, and the creature moves a little.",
+ "input": true,
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 10
+  }
+ ]
+}
